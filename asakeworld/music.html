@@ -1,134 +1,298 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Asake World | Music</title>
+  <title>asake World | my rotation</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="top">
 
-  <header>
-    <a href="index.html" class="logo">ASAKE WORLD ✦</a>
+  <header class="site-header">
+    <a href="index.html" class="logo">ASAKE WORLD ✳</a>
 
-    <nav>
-      <a href="index.html">HOME</a>
-      <a href="about.html">ABOUT</a>
-      <a href="music.html" class="active">MUSIC</a>
-      <a href="events.html">EVENTS</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">home</a>
+      <a href="about.html">about</a>
+      <a href="music.html" aria-current="page">my rotation</a>
+      <a href="events.html">live notes</a>
     </nav>
   </header>
 
   <main>
 
-    <section class="page-heading music-heading">
-      <p class="small-title">02 / THE SOUND</p>
-      <h1>FEEL THE<br><em>RHYTHM.</em></h1>
-      <p>Explore the sounds of Asake.</p>
+    <!-- MUSIC INTRO -->
+    <section class="page-intro music-intro">
+      <span class="eyebrow">
+        my personal playlist
+      </span>
+
+      <h1>ON <em>REPEAT.</em></h1>
+
+      <p class="handwritten">
+        songs I never get tired of.
+      </p>
+
+      <p>
+        an archive of asake's music,
+        plus a few of my personal favorites.
+      </p>
     </section>
 
-    <div class="ticker">
-      <div class="ticker-text">
-        TURN IT UP ✦ MR. MONEY ✦ LUNGU BOY ✦
-        WORK OF ART ✦ TURN IT UP ✦ MR. MONEY ✦
-        LUNGU BOY ✦ WORK OF ART ✦
+    <!-- ANIMATED BANNER -->
+    <div class="ticker" aria-label="Good music only">
+      <div class="ticker-track" aria-hidden="true">
+        <span>
+          no skips ✳ on repeat ✳
+        </span>
+        <span>
+          no skips ✳ on repeat ✳
+        </span>
       </div>
     </div>
 
-    <section class="music-section">
-      
-<div class="audio-box">
-  <p>NOW PLAYING ✦</p>
-  <h3>FEEL THE SOUND OF ASAKE</h3>
+    <!-- ALBUM ARCHIVE -->
+    <section class="discography">
 
-  <audio controls>
-    <source src="audio/asake-song.mp3" type="audio/mpeg">
-  </audio>
-</div>
+      <span class="eyebrow">
+        the collection
+      </span>
 
-      <p class="small-title">THE DISCOGRAPHY</p>
-      <h2>THE <em>ALBUMS.</em></h2>
+      <h2>THE <em>albums.</em></h2>
+
+      <p class="section-description">
+        three projects from asake's discography.
+        click a cover's album link to learn more.
+      </p>
 
       <div class="album-grid">
 
-        <a href="#album-one" class="album">
-          <div class="album-image">
+        <article class="album-card">
+          <div class="album-photo">
             <img src="images/album1.jpg"
-                 alt="Mr. Money with the Vibe album cover">
+                 alt="mr. money with the vibe album cover">
           </div>
-          <h3>MR. MONEY WITH THE VIBE</h3>
-          <p>2022 / ALBUM</p>
-          <span>DISCOVER ↗</span>
-        </a>
 
-        <a href="#album-two" class="album">
-          <div class="album-image">
+          <span class="album-number">01 / 2022</span>
+          <h3>mr money with the vibe</h3>
+          <p>debut studio album</p>
+
+          <a href="#album-one">
+            read about it ↗
+          </a>
+        </article>
+
+        <article class="album-card">
+          <div class="album-photo">
             <img src="images/album2.jpg"
-                 alt="Work of Art album cover">
+                 alt="qork of art album cover">
           </div>
-          <h3>WORK OF ART</h3>
-          <p>2023 / ALBUM</p>
-          <span>DISCOVER ↗</span>
-        </a>
 
-        <a href="#album-three" class="album">
-          <div class="album-image">
+          <span class="album-number">02 / 2023</span>
+          <h3>work of art</h3>
+          <p>studio album</p>
+
+          <a href="#album-two">
+            read about it ↗
+          </a>
+        </article>
+
+        <article class="album-card">
+          <div class="album-photo">
             <img src="images/album3.jpg"
                  alt="Lungu Boy album cover">
           </div>
-          <h3>LUNGU BOY</h3>
-          <p>2024 / ALBUM</p>
-          <span>DISCOVER ↗</span>
-        </a>
+
+          <span class="album-number">03 / 2024</span>
+          <h3>lungu boy</h3>
+          <p>studio album</p>
+
+          <a href="#album-three">
+            read about it ↗
+          </a>
+        </article>
 
       </div>
     </section>
 
-    <section class="album-details">
-      <h2>EXPLORE THE <em>SOUND.</em></h2>
+    <!-- ALBUM INFORMATION -->
+    <section class="album-archive">
+
+      <h2>inside the <em>archive</em></h2>
 
       <article id="album-one">
-        <span>01 / 2022</span>
-        <h3>MR. MONEY WITH THE VIBE</h3>
+        <span>archive note 1</span>
+        <h3>mr money with the vibe</h3>
         <p>
-          Asake's debut studio album introduces his
-          high-energy blend of Afrobeats, Amapiano,
-          and Fuji-inspired sounds.
+          released in 2022, asake's debut album
+          helped establish his energetic sound
+          and distinctive musical identity.
         </p>
-        <a href="#top">BACK TO TOP ↑</a>
       </article>
 
       <article id="album-two">
-        <span>02 / 2023</span>
+        <span>archive note 2</span>
         <h3>WORK OF ART</h3>
         <p>
-          An album showcasing Asake's rhythmic
-          production, melodies, and distinctive
-          musical identity.
+          released in 2023, work of art continued
+          to develop asake's sound and artistic
+          identity. its visual presentation is
+          one of the inspirations for this website.
         </p>
-        <a href="#top">BACK TO TOP ↑</a>
       </article>
 
       <article id="album-three">
-        <span>03 / 2024</span>
-        <h3>LUNGU BOY</h3>
+        <span>archive note 3</span>
+        <h3>lungu boy</h3>
         <p>
-          A project expanding on Asake's sound
-          through collaborations, musical influences,
-          and creative experimentation.
+          eeleased in 2024, lungu boy explores
+          collaborations and different musical
+          influences while maintaining asake's
+          recognizable sound.
         </p>
-        <a href="#top">BACK TO TOP ↑</a>
       </article>
+
+    </section>
+
+    <!-- MY FAVORITE SONGS -->
+    <section class="rotation-section">
+
+      <div class="rotation-heading">
+        <span class="eyebrow">
+          straight from my playlist
+        </span>
+
+        <h2>the personal<br>
+          <em>rotation</em>
+        </h2>
+
+        <p>
+          these aren't necessarily his biggest hits.
+          they're the songs i always find myself
+          coming back to.
+        </p>
+
+        <span class="handwritten">
+          no skips allowed ♡
+        </span>
+      </div>
+
+      <div class="song-grid">
+
+        <!-- FAVORITE SONG ONE -->
+        <article class="song-card song-peach">
+
+          <div class="song-card-top">
+            <span>track 1</span>
+          </div>
+
+          <h3>mogbe</h3>
+
+          <p class="song-subtitle">
+           why this one?
+          </p>
+
+          <p>
+            this is from his 'work of art album'! 
+            i love a good love song,
+            and the vocals and instrumentals are amazing
+          </p>
+
+        </article>
+
+        <!-- FAVORITE SONG TWO -->
+        <article class="song-card song-green">
+
+          <div class="song-card-top">
+            <span>track 2</span>
+          </div>
+
+          <h3>fuji vibe</h3>
+
+          <p class="song-subtitle">
+            why this one?
+          </p>
+
+          <p>
+          from his "lungu boy" album!
+          this one is so incredibly lively and energizing
+          i love how he incorporates fuji influences into his music
+          </p>
+
+        </article>
+
+        <!-- FAVORITE SONG THREE -->
+        <article class="song-card song-purple">
+
+          <div class="song-card-top">
+            <span>track 3</span>
+          </div>
+
+          <h3>dupe</h3>
+
+          <p class="song-subtitle">
+            why this one?
+          </p>
+            this one is from his "mr money with the vibe album"
+            i particularly love how this song attest to never giving up
+            work hard, stay on your grind, and things will work out!
+          <p>
+          </p>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- LISTENING STATION -->
+    <section class="listening-station">
+
+      <div class="listening-intro">
+        <span class="eyebrow">listening corner <3</span>
+
+        <h2>PRESS <em>PLAY.</em></h2>
+
+        <p>
+          music is meant to be experienced,
+          not just read about. explore asake's
+          songs through the official spotify catalog.
+        </p>
+
+        <a href="https://open.spotify.com/search/Asake"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="retro-button">
+          listen on spotify ↗
+        </a>
+      </div>
+
+      <div class="cassette">
+        <span class="cassette-brand">
+         mixtape / 001
+        </span>
+
+        <div class="cassette-label">
+          <strong>my rotation ♡</strong>
+        </div>
+
+        <div class="cassette-window">
+          <span class="reel"></span>
+          <span>♫</span>
+          <span class="reel"></span>
+        </div>
+
+        <p>personal collection</p>
+      </div>
+
     </section>
 
   </main>
 
   <footer>
-    <p>ASAKE WORLD © 2026</p>
-    <p>UNOFFICIAL FAN WEBSITE / CLASS PROJECT</p>
+    <p>fan-made class project</p>
+    <a href="#top">back to top ↑</a>
   </footer>
 
 </body>
