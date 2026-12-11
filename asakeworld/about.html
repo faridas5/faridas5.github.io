@@ -1,7 +1,6 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,82 +8,154 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="top">
 
-  <header>
-    <a href="index.html" class="logo">ASAKE WORLD ✦</a>
+  <header class="site-header">
+    <a href="index.html" class="logo">ASAKE WORLD ✳</a>
 
-    <nav>
+    <nav aria-label="Main navigation">
       <a href="index.html">HOME</a>
-      <a href="about.html" class="active">ABOUT</a>
-      <a href="music.html">MUSIC</a>
-      <a href="events.html">EVENTS</a>
+      <a href="about.html" aria-current="page">ABOUT</a>
+      <a href="music.html">MY ROTATION</a>
+      <a href="events.html">LIVE NOTES</a>
     </nav>
   </header>
 
   <main>
 
-    <section class="page-heading">
-      <p class="small-title">01 / THE ARTIST</p>
-      <h1>THE MAN BEHIND<br><em>THE MUSIC.</em></h1>
+    <!-- INTRODUCTION -->
+    <section class="page-intro about-intro">
+      <span class="eyebrow">ISSUE 01 / THE ARTIST</span>
+
+      <h1>THE MAN.<br>
+        <em>THE MUSIC.</em>
+      </h1>
+
+      <p class="handwritten">
+        getting to know Mr. Money.
+      </p>
     </section>
 
-    <section class="about-section">
+    <!-- ARTIST STORY -->
+    <section class="artist-story">
 
-      <div class="about-photo">
-        <img src="images/about.jpg" alt="Asake artist portrait">
-        <span class="sticker">MR. MONEY ✦</span>
-      </div>
-
-      <div class="about-text">
-        <p class="small-title">GET TO KNOW ASAKE</p>
-
-        <h2>AHMED<br>OLOLADE.</h2>
-
-        <p>
-          Asake, born Ahmed Ololade, is a Nigerian singer
-          and songwriter recognized for his unique sound
-          and energetic approach to music.
-        </p>
-
-        <p>
-          His music combines elements of Afrobeats,
-          Amapiano, and Fuji, bringing together rhythmic
-          production, memorable melodies, and Yoruba
-          cultural influences.
-        </p>
-
-        <p>
-          Beyond his music, Asake is also known for
-          his distinctive fashion choices, visual
-          storytelling, and exciting performances.
-        </p>
-
-        <div class="facts">
-          <p><strong>FROM:</strong> Nigeria</p>
-          <p><strong>SOUND:</strong> Afrobeats / Amapiano / Fuji</p>
-          <p><strong>KNOWN AS:</strong> Mr. Money</p>
+      <div class="portrait-stack">
+        <div class="portrait-frame">
+          <img src="images/about.jpg"
+               alt="Portrait of Asake">
         </div>
+
+        <div class="portrait-caption">
+          asake / the artist / nigeria
+        </div>
+
+        <span class="portrait-sticker">
+         mr money ✳
+        </span>
+      </div>
+
+      <div class="story-writing">
+
+        <span class="eyebrow">
+          a little background
+        </span>
+
+        <h2>MEET <em>ASAKE.</em></h2>
+
+        <p>
+          ahmed ololade, professionally known as asake,
+          is a nigerian singer and songwriter who has
+          become one of the recognizable voices in
+          contemporary afrobeats.
+        </p>
+
+        <p>
+          his music blends afrobeats, amapiano,
+          and fuji influences, creating a sound
+          known for energetic percussion,
+          memorable melodies, and yoruba
+          cultural expression.
+        </p>
+
+        <p>
+          beyond the music, asake's fashion,
+          album artwork, and visual identity
+          are important parts of his artistry.
+        </p>
+
+        <div class="artist-facts">
+          <div>
+            <span>origin</span>
+            <strong>NIGERIA</strong>
+          </div>
+
+          <div>
+            <span>sound</span>
+            <strong>afrobeats + fuji + amapiano</strong>
+          </div>
+
+          <div>
+            <span>aka</span>
+            <strong>mr money</strong>
+          </div>
+        </div>
+
       </div>
 
     </section>
 
-    <section class="quote-section">
-      <p>THE ARTIST. THE CULTURE.</p>
-      <h2>THE <em>ENERGY.</em></h2>
+    <!-- PERSONAL CONNECTION -->
+    <section class="personal-connection">
 
-      <a href="music.html" class="button">
-        DISCOVER HIS SOUND ↗
+      <div class="connection-label">
+        <span>my journal</span>
+      </div>
+
+      <div class="connection-paper">
+
+        <h2>why his music<br>
+          <em>stands out to me</em>
+        </h2>
+
+        <p>
+          one of the things i enjoy most about asake
+          is how recognizable his sound is.
+          his music brings together different
+          influences while still feeling distinctly
+          his own.
+        </p>
+
+        <p>
+          i also love how much personality comes
+          through in his visuals, fashion,
+          and performances. that's part of
+          what inspired the look of this website.
+        </p>
+
+        <p class="handwritten">
+          music with personality. ♡
+        </p>
+
+      </div>
+    </section>
+
+    <!-- NEXT PAGE -->
+    <section class="next-page">
+      <p>explore the archive</p>
+      <h2>next up:<br><em>the music</em></h2>
+      <a href="music.html" class="retro-button">
+        my rotation ↗
       </a>
     </section>
 
   </main>
 
   <footer>
-    <p>ASAKE WORLD © 2026</p>
-    <p>UNOFFICIAL FAN WEBSITE / CLASS PROJECT</p>
+    <p>fan-made class project</p>
+    <a href="#top">back to top ↑</a>
   </footer>
 
 </body>
 </html>
+
 
